@@ -1,0 +1,28 @@
+name: sakina
+description: سكينة - القرآن الكريم: نص وصوت وإذاعة وصور المصحف
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  http: ^1.2.2
+  provider: ^6.1.2
+  just_audio: ">=0.9.40 <0.11.0"
+  just_audio_background: ^0.0.1-beta.13
+  cached_network_image: ^3.4.1
+  shared_preferences: ^2.3.3
+  google_fonts: ^6.2.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
